@@ -1,0 +1,17 @@
+# Core data-science dependencies
+numpy
+pandas
+matplotlib
+matplotlib-inline
+joblib
+
+# Machine-learning libraries
+# TargetEncoder is available in scikit-learn 1.3 and newer.
+scikit-learn>=1.3
+xgboost
+lightgbm
+
+# Jupyter Notebook support
+ipython
+ipykernel
+notebook
